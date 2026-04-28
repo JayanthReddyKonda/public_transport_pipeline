@@ -1,0 +1,18 @@
+[project]
+name = "public-transport-pipeline"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.136.1",
+    "motor>=3.7.1",
+    "pandas>=3.0.2",
+    "pydantic>=2.13.3",
+    "python-multipart>=0.0.20",
+    "python-dotenv>=1.2.2",
+    "uvicorn>=0.46.0",
+    "pytest>=8.4.2",
+    "matplotlib>=3.9.0",
+    "plotly>=5.18.0",
+]
